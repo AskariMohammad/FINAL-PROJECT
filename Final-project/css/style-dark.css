@@ -1,0 +1,36 @@
+ nav a {
+  color: #f8f9fa;
+  margin: 0 1rem;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav{
+   background-color: #121212;
+  color: #f8f9fa;
+  padding: 4rem 0;
+}
+
+.mainpart {
+  background-color: #000000;
+  color: #f8f9fa;
+  padding: 4rem 0;
+}
+.mainpart .card {
+  background-color: #4d4b4b;
+  color: #f8f9fa;
+  border: none;
+  transition: all 0.3s ease;
+  border: red;
+}
+.mainpart.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(231, 16, 16, 0.767);
+  background-color: rgb(55.5, 55.5, 55.5);
+}
+
+footer {
+  background-color: #121212;
+  color: #f8f9fa;
+  text-align: center;
+}

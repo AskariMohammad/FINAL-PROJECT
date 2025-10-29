@@ -1,0 +1,10 @@
+.add-to-cart{
+    background-color: map-get($theme-colors , primary )!important;
+    
+   &:hover{
+        background-color: lighten(map-get($theme-colors , primary), 20%)!important;
+    }
+    
+    border-radius: 25px
+};
+

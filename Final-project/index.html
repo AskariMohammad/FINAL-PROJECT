@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online-SHOP</title>
+    <link rel="shortcut icon" href="Images\FAVICON.png" type="image/x-icon">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="css/Style.min.css  " id="easymode">
+
+</head>
+
+<!-- ................................................................................. -->
+
+<body>
+
+
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid ">
+            <a class="navbar-brand" href="#">&#x1f6d2 Online-SHOP</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll"
+                aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarScroll">
+                <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">product</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">About us</a>
+                    </li>
+
+                </ul>
+
+            </div>
+            <button onclick="mood()" class="btn btn-primary" id="dlmmod">darkmode</button>
+        </div>
+
+    </nav>
+
+
+    <!-- ...................................................................................................-->
+
+
+    <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"
+                aria-label="Slide 3"></button>
+
+        </div>
+
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="Images\speaker.jpg" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="Images\running.jpg" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="Images\bag.jpg" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="Images\mouse.jpg" class="d-block w-100" alt="...">
+            </div>
+
+            <div class="carousel-item">
+                <img src="Images\watch.jpg" class="d-block w-100" alt="...">
+            </div>
+
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+
+    <!-- .................................................................................................... -->
+
+
+    <main class=" mainpart row px-0 mx-0 container-fluid text-center ">
+
+
+        <section class="col-md-7">
+            <h2 class="text-center">our products</h2>
+
+            <section class="row  ">
+
+                <div class="col-md-4 p-4 ">
+                    <div class="card">
+                        <img src="Images\speaker2.jpg" class="card-img-top" alt="...">
+
+                        <div class="product" data-id="1" data-name="Speaker" data-price="35">
+                            <h3> &#128205; Speaker</h3>
+                            <p>Real Price:$45
+                                <br>
+                                <br>
+                                <strong class="text-danger">%off===>$35</strong>
+                            </p>
+                            <button type="button" class="add-to-cart  w-100 p-3 border-warning ">&#x1f6d2 Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-md-4 p-4">
+                    <div class="card">
+                        <img src="Images\running2.jpg" class="card-img-top" alt="...">
+                        <div class="product" data-id="2" data-name=" shose" data-price="100">
+                            <h3>&#128205;Running shose</h3>
+                            <p>Real price:$150
+                                <br>
+                                <br>
+                                <strong class="text-danger">%off===>$100</strong>
+                            </p>
+
+                            <button class="add-to-cart  w-100 p-3 border-warning ">&#x1f6d2 Add to Cart</button>
+                        </div>
+                    </div>
+
+
+                </div>
+
+
+                <div class="col-md-4 p-4 ">
+                    <div class="card">
+                        <img src="Images\bag2.jpg" class="card-img-top" alt="...">
+                        <div class="product" data-id="3" data-name="bag" data-price="15">
+                            <h3>&#128205;bag</h3>
+                            <p>without %off
+                                <br>
+                            </p>
+                            <p>Price: $15</p>
+
+                            <button class="add-to-cart w-100 p-3 border-warning ">&#x1f6d2 Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+
+            </section>
+
+            <section class="row">
+
+                <div class="col-md-4 p-4">
+                    <div class="card">
+                        <img src="Images\mouse2.jpg" class="card-img-top" alt="...">
+                        <div class="product" data-id="4" data-name=" mouse" data-price="45">
+                            <h3>&#128205; mouse</h3>
+                            <p>without %off
+                                <br>
+                            </p>
+                            <p>Price: $45</p>
+                            <br>
+                            <button class="add-to-cart  w-100 p-3 border-warning">&#x1f6d2 Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-md-4 p-4">
+                    <div class="card">
+                        <img src="Images\watch2.jpg" class="card-img-top" alt="...">
+                        <div class="product" data-id="5" data-name="watch" data-price="120">
+                            <h3>&#128205;Smart watch</h3>
+                            <p>without %off
+                                <br>
+                            </p>
+                            <p>Price: $120</p>
+                            <button class="add-to-cart  w-100 p-3 border-warning">&#x1f6d2 Add to Cart</button>
+                            <br>
+                        </div>
+                    </div>
+
+
+                </div>
+
+
+
+
+
+            </section>
+
+        </section>
+
+
+        <aside class="col-md-5 p-5">
+
+            <div class="card p-2 ">
+
+                <div id="shopping-cart">
+                    <h2>&#x1f6d2 Shopping Cart </h2>
+                    <ul class="p-5" id="cart-items"></ul>
+
+                    <p id="total-cost">Total: $0</p>
+                </div>
+
+            </div>
+
+        </aside>
+
+    </main>
+    <footer class="text-center p-4 text-bg-warning">
+        CopyRights/desinged by Askari
+        <br>
+        <small>2025</small>
+    </footer>
+
+    <script src="script.js">
+
+
+
+    </script>
+
+</body>
+
+</html>
